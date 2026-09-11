@@ -1,0 +1,3 @@
+# Public template. Copy to config.local.yaml only on the local machine.
+# The default is intentionally empty so a new user is asked for their own path.
+global_learning_root: null

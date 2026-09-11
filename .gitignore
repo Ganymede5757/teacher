@@ -1,0 +1,5 @@
+# Machine-local Teacher bootstrap configuration.
+config.local.yaml
+
+# Personal learning state if this skill directory/repository is used as a learning root.
+/.teacher/

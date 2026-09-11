@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teacher 项目式学习"
+  short_description: "用已会知识推进真实项目，只补真正缺失的新知识，让你自己做出来"
+  default_prompt: "Use $teacher to teach me through my real project without giving away answers I can derive myself."
